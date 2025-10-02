@@ -30,3 +30,33 @@ export  let bodystyle = [
         name:"Truck"
     }
 ]
+
+
+export let bigmatter = [
+
+    {
+        icon :"/carservices.png",
+        heading:"Special Financing Offers",
+        description:"Our stress-free finance department that canfind financial solutions to save you money."
+    },
+
+    {
+        icon :"/dealership.png",
+        heading:"Special Financing Offers",
+        description:"Our stress-free finance department that canfind financial solutions to save you money."
+    },
+
+    {
+        icon :"/finance.png",
+        heading:"Special Financing Offers",
+        description:"Our stress-free finance department that canfind financial solutions to save you money."
+    },
+
+    {
+        icon :"transparent.png",
+        heading:"Special Financing Offers",
+        description:"Our stress-free finance department that canfind financial solutions to save you money."
+    },
+
+
+]
